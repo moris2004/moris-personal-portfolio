@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Comments | MORIS MAJAR</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="scifi-page">
+  <canvas id="scifi-canvas"></canvas>
+  <div class="sci-grid-overlay"></div>
+
+  <header class="scifi-header">
+    <nav class="scifi-nav">
+      <a href="index.html" class="brand-box">
+        <span class="brand-monogram">M</span>
+        <div class="brand-text">
+          <strong>MORIS MAJAR</strong>
+          <small>Personal Portfolio</small>
+        </div>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">☰</button>
+
+      <ul class="scifi-nav-links" id="nav-links">
+        <li><a href="index.html">🏠 Homepage</a></li>
+        <li><a href="biodata.html">👤 My Biodata</a></li>
+        <li><a href="portfolio.html">🗂️ My Portfolio</a></li>
+        <li><a href="video.html">▶️ My Video</a></li>
+        <li><a href="comments.html" class="active-pill">💬 Your Comments</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="scifi-main">
+    <div class="subpage-header">
+      <div class="header-badge-box">💬</div>
+      <div>
+        <h1 class="subpage-title">Your Comments</h1>
+        <p class="subpage-sub">I’d love to hear your thoughts! Feel free to leave a comment, suggestion, or feedback.</p>
+      </div>
+    </div>
+
+    <div class="comments-layout">
+      <!-- Left: Leave a Comment Form -->
+      <section class="neon-card comment-form-card">
+        <h2 class="card-heading">✏️ Leave a Comment</h2>
+
+        <form id="comment-form">
+          <div class="form-field">
+            <label for="c-name">Name <span class="req-star">*</span></label>
+            <input type="text" id="c-name" class="neon-input" placeholder="👤 Enter your name" required />
+          </div>
+
+          <div class="form-field">
+            <label for="c-email">Email <span class="req-star">*</span></label>
+            <input type="email" id="c-email" class="neon-input" placeholder="✉️ Enter your email" required />
+          </div>
+
+          <div class="form-field">
+            <label>Rating <span class="req-star">*</span></label>
+            <div class="star-rating-row" role="group" aria-label="Rating">
+              <button type="button" class="star-btn" data-star="1">★</button>
+              <button type="button" class="star-btn" data-star="2">★</button>
+              <button type="button" class="star-btn" data-star="3">★</button>
+              <button type="button" class="star-btn" data-star="4">★</button>
+              <button type="button" class="star-btn active" data-star="5">★</button>
+            </div>
+            <input type="hidden" id="rating-value" value="5" />
+          </div>
+
+          <div class="form-field">
+            <label for="c-message">Message <span class="req-star">*</span></label>
+            <textarea id="c-message" rows="4" class="neon-textarea" placeholder="💬 Write your comment here..." required></textarea>
+          </div>
+
+          <button type="submit" class="submit-comment-btn">➤ Submit Comment</button>
+        </form>
+
+        <div id="submitted-comments"></div>
+      </section>
+
+      <!-- Right: Get in Touch + Follow Me -->
+      <div class="right-stack">
+        <section class="neon-card">
+          <h2 class="card-heading">👥 Get in Touch</h2>
+
+          <div class="contact-row">
+            <span>✉️</span>
+            <span>moris_bi24@iluv.ums.edu.my</span>
+          </div>
+          <div class="contact-row">
+            <span>📸</span>
+            <span>morism04</span>
+          </div>
+          <div class="contact-row">
+            <span>🎵</span>
+            <span>Mors</span>
+          </div>
+          <div class="contact-row">
+            <span>▶️</span>
+            <span>ris9084</span>
+          </div>
+          <div class="contact-row">
+            <span>in</span>
+            <span>Moris Majar</span>
+          </div>
+        </section>
+
+        <section class="neon-card">
+          <h2 class="card-heading">🔗 Follow Me</h2>
+
+          <div class="social-icons-row">
+            <a href="https://www.instagram.com/morism04?gwpx=MTgwd3Y5dmloemZ4bg%3D%3D&utm_source=qr" target="_blank" rel="noopener" class="social-circle-btn" title="Instagram">IG</a>
+            <a href="https://youtube.com/@ris9084?si=Is-0MH6CyDMGgONi" target="_blank" rel="noopener" class="social-circle-btn" title="YouTube">▶</a>
+            <a href="https://www.tiktok.com/@miuso_moshiku?_r=1&_t=ZS-9BpA6lxRLLp" target="_blank" rel="noopener" class="social-circle-btn" title="TikTok">♪</a>
+            <a href="https://www.linkedin.com/in/moris-majar-71790b335?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noopener" class="social-circle-btn" title="LinkedIn">in</a>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

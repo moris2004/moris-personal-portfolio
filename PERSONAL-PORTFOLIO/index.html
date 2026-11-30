@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MORIS MAJAR | Personal Portfolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="scifi-page">
+  <canvas id="scifi-canvas"></canvas>
+  <div class="sci-grid-overlay"></div>
+
+  <header class="scifi-header">
+    <nav class="scifi-nav">
+      <a href="index.html" class="brand-box">
+        <span class="brand-monogram">M</span>
+        <div class="brand-text">
+          <strong>MORIS MAJAR</strong>
+          <small>Personal Portfolio</small>
+        </div>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">☰</button>
+
+      <ul class="scifi-nav-links" id="nav-links">
+        <li><a href="index.html" class="active-pill">🏠 Homepage</a></li>
+        <li><a href="biodata.html">👤 My Biodata</a></li>
+        <li><a href="portfolio.html">🗂️ My Portfolio</a></li>
+        <li><a href="video.html">▶️ My Video</a></li>
+        <li><a href="comments.html">💬 Your Comments</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="scifi-main">
+    <!-- UMS & FKI Logos -->
+    <div class="uni-logos-strip">
+      <div class="uni-logo-item">
+        <img src="assets/images/logo ums.png" alt="Logo UMS" />
+        <span>UMS</span>
+      </div>
+      <div class="uni-sep"></div>
+      <div class="uni-logo-item">
+        <img src="assets/images/logo fki.png" alt="Logo FKI" />
+        <span>Faculty of Computing &amp; Informatics</span>
+      </div>
+    </div>
+
+    <section class="hero-stage">
+      <!-- Left Column -->
+      <div class="hero-left">
+        <p class="script-hello">Hello, I’m</p>
+        <h1 class="hero-name">MORIS MAJAR</h1>
+
+        <ul class="acad-list">
+          <li>
+            <span class="acad-icon">🎓</span>
+            <span>Ijazah Sarjana Muda Teknologi Maklumat Dengan Kepujian (Teknologi Multimedia) (HC12)</span>
+          </li>
+          <li>
+            <span class="acad-icon">🏛️</span>
+            <span>Fakulti Komputeran Dan Informatik (FKI)</span>
+          </li>
+          <li>
+            <span class="acad-icon">📍</span>
+            <span>Universiti Malaysia Sabah Kampus Antarabangsa Labuan. (UMSKAL)</span>
+          </li>
+        </ul>
+
+        <div class="intro-box">
+          <div class="code-badge">&lt;/&gt;</div>
+          <div class="intro-copy">
+            <p class="intro-highlight">
+              Welcome to my official Digital Portfolio for <strong>IM22503 Multimedia Web Programming.</strong>
+            </p>
+            <p class="intro-sub">
+              I am a 22-year-old Year 3 Multimedia Technology undergraduate at Universiti Malaysia Sabah Kampus Antarabangsa Labuan (UMSKAL).
+            </p>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a href="portfolio.html" class="btn-neon-primary">▷ Explore My Work →</a>
+          <a href="biodata.html" class="btn-neon-dark">👤 My Biodata</a>
+        </div>
+      </div>
+
+      <!-- Center Column -->
+      <div class="hero-center">
+        <div class="halo-wrapper">
+          <div class="halo-ring"></div>
+          <div class="halo-scan"></div>
+          <img src="assets/images/Picture Profile.jpeg" alt="Moris Majar Profile Picture" class="center-profile-img" />
+          <div class="campus-badge">UMSKAL • LABUAN</div>
+        </div>
+      </div>
+
+      <!-- Right Column -->
+      <aside class="hero-right">
+        <a href="portfolio.html" class="skill-pill">
+          <span class="skill-symbol">&lt;/&gt;</span>
+          <span class="skill-label">Web Design</span>
+        </a>
+        <a href="video.html" class="skill-pill">
+          <span class="skill-symbol">🎬</span>
+          <span class="skill-label">Multimedia</span>
+        </a>
+        <a href="portfolio.html" class="skill-pill">
+          <span class="skill-symbol">🧊</span>
+          <span class="skill-label">3D Modeling</span>
+        </a>
+        <a href="portfolio.html" class="skill-pill">
+          <span class="skill-symbol">💠</span>
+          <span class="skill-label">AR Technology</span>
+        </a>
+      </aside>
+    </section>
+
+    <!-- Clean Bottom Music Dock -->
+    <section class="music-dock" aria-label="Background Music Player">
+      <div class="music-left">
+        <div class="music-note-box">🎵</div>
+        <div class="music-meta">
+          <strong>Background Music</strong>
+          <small>Multimedia Audio</small>
+        </div>
+      </div>
+
+      <div class="music-divider"></div>
+
+      <div class="music-controls">
+        <button type="button" id="prev-track" class="ctrl-btn" title="Previous">⏮</button>
+        <button type="button" id="play-pause-btn" class="ctrl-play" title="Play / Pause">▶</button>
+        <button type="button" id="next-track" class="ctrl-btn" title="Next">⏭</button>
+
+        <div class="seek-wrap">
+          <input type="range" id="seek-bar" min="0" max="100" value="0" step="0.1" />
+        </div>
+        <span id="time-display" class="time-text">0:00 / 0:00</span>
+
+        <button type="button" id="mute-btn" class="ctrl-btn" title="Mute / Unmute">🔊</button>
+        <input type="range" id="volume-bar" min="0" max="1" step="0.05" value="0.8" class="vol-slider" title="Volume" />
+      </div>
+
+      <audio id="home-audio" preload="metadata"></audio>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
