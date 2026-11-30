@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Biodata | MORIS MAJAR</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="scifi-page">
+  <canvas id="scifi-canvas"></canvas>
+  <div class="sci-grid-overlay"></div>
+
+  <header class="scifi-header">
+    <nav class="scifi-nav">
+      <a href="index.html" class="brand-box">
+        <span class="brand-monogram">M</span>
+        <div class="brand-text">
+          <strong>MORIS MAJAR</strong>
+          <small>Personal Portfolio</small>
+        </div>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">☰</button>
+
+      <ul class="scifi-nav-links" id="nav-links">
+        <li><a href="index.html">🏠 Homepage</a></li>
+        <li><a href="biodata.html" class="active-pill">👤 My Biodata</a></li>
+        <li><a href="portfolio.html">🗂️ My Portfolio</a></li>
+        <li><a href="video.html">▶️ My Video</a></li>
+        <li><a href="comments.html">💬 Your Comments</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="scifi-main">
+    <div class="subpage-header">
+      <div class="header-badge-box">👤</div>
+      <div>
+        <h1 class="subpage-title">My Biodata</h1>
+        <p class="subpage-sub">A brief overview of my background, education, skills and interests.</p>
+      </div>
+    </div>
+
+    <!-- Top 3-Box Row -->
+    <div class="biodata-top-grid">
+      <div class="neon-card biodata-photo-box">
+        <div class="biodata-halo">
+          <div class="halo-ring"></div>
+          <div class="halo-scan"></div>
+          <img src="assets/images/Picture Biodata.jpeg" alt="Moris Majar Biodata Photo" />
+        </div>
+      </div>
+
+      <div class="neon-card">
+        <div class="about-row">
+          <h2 class="card-heading" style="margin-bottom:0;">👤 About Me</h2>
+          <span class="signature-text">Moris<br>Majar</span>
+        </div>
+        <p style="color:var(--text-soft); font-size:0.88rem; line-height:1.55; margin-top:0.65rem;">
+          A passionate multimedia and web technology learner who enjoys creating creative and interactive digital content.
+        </p>
+
+        <div class="info-chips-row">
+          <span class="info-chip">🎓 Degree</span>
+          <span class="info-chip">📍 Tawau</span>
+          <span class="info-chip">✉️ moris_bi24@iluv.ums.edu.my</span>
+        </div>
+      </div>
+
+      <div class="neon-card">
+        <h2 class="card-heading">☆ Skills</h2>
+
+        <div class="skill-bar-row">
+          <div class="skill-bar-top"><span>&lt;/&gt; Web Design (HTML/CSS)</span><span>90%</span></div>
+          <div class="skill-track"><div class="skill-fill" style="width:90%;"></div></div>
+        </div>
+
+        <div class="skill-bar-row">
+          <div class="skill-bar-top"><span>JS JavaScript</span><span>80%</span></div>
+          <div class="skill-track"><div class="skill-fill" style="width:80%;"></div></div>
+        </div>
+
+        <div class="skill-bar-row">
+          <div class="skill-bar-top"><span>🎞️ Multimedia Editing</span><span>85%</span></div>
+          <div class="skill-track"><div class="skill-fill" style="width:85%;"></div></div>
+        </div>
+
+        <div class="skill-bar-row" style="margin-bottom:0;">
+          <div class="skill-bar-top"><span>🧊 3D Modelling</span><span>75%</span></div>
+          <div class="skill-track"><div class="skill-fill" style="width:75%;"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Row: Interests + My Timetable -->
+    <div class="biodata-bottom-grid">
+      <div class="neon-card">
+        <h2 class="card-heading">♡ Interests</h2>
+        <div class="interests-grid">
+          <div class="interest-box"><span>🎤</span><small>Singing</small></div>
+          <div class="interest-box"><span>📷</span><small>Photography</small></div>
+          <div class="interest-box"><span>▶️</span><small>Video Editing</small></div>
+          <div class="interest-box"><span>🎵</span><small>Music</small></div>
+        </div>
+      </div>
+
+      <div class="neon-card">
+        <h2 class="card-heading">📅 My Timetable</h2>
+        <div style="overflow-x:auto;">
+          <table class="timetable-table">
+            <thead>
+              <tr>
+                <th>Hari</th>
+                <th>Masa</th>
+                <th>Kelas</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Isnin</td>
+                <td>8:00 AM – 10:00 AM</td>
+                <td>IM22503 – Multimedia Web Programming</td>
+              </tr>
+              <tr>
+                <td>Rabu</td>
+                <td>8:00 AM – 10:00 AM</td>
+                <td>IM32303 – Computer Graphics</td>
+              </tr>
+              <tr>
+                <td>Khamis</td>
+                <td>2:00 PM – 4:00 PM</td>
+                <td>IT32603 – Augmented Reality</td>
+              </tr>
+              <tr>
+                <td>Jumaat</td>
+                <td>8:00 AM – 10:00 AM</td>
+                <td>IP00903 – Principles of Accounting</td>
+              </tr>
+              <tr>
+                <td>Jumaat</td>
+                <td>2:00 PM – 4:00 PM</td>
+                <td>IT32503 – Cyber Security</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- Clean Bottom Music Dock -->
+    <section class="music-dock" aria-label="Background Music Player">
+      <div class="music-left">
+        <div class="music-note-box">🎵</div>
+        <div class="music-meta">
+          <strong>Background Music</strong>
+          <small>Multimedia Audio</small>
+        </div>
+      </div>
+      <div class="music-divider"></div>
+      <div class="music-controls">
+        <button type="button" id="prev-track" class="ctrl-btn">⏮</button>
+        <button type="button" id="play-pause-btn" class="ctrl-play">▶</button>
+        <button type="button" id="next-track" class="ctrl-btn">⏭</button>
+        <div class="seek-wrap"><input type="range" id="seek-bar" min="0" max="100" value="0" step="0.1" /></div>
+        <span id="time-display" class="time-text">0:00 / 0:00</span>
+        <button type="button" id="mute-btn" class="ctrl-btn">🔊</button>
+        <input type="range" id="volume-bar" min="0" max="1" step="0.05" value="0.8" class="vol-slider" />
+      </div>
+      <audio id="home-audio" preload="metadata"></audio>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

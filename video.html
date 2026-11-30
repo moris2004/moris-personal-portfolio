@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Video | MORIS MAJAR</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="scifi-page">
+  <canvas id="scifi-canvas"></canvas>
+  <div class="sci-grid-overlay"></div>
+
+  <header class="scifi-header">
+    <nav class="scifi-nav">
+      <a href="index.html" class="brand-box">
+        <span class="brand-monogram">M</span>
+        <div class="brand-text">
+          <strong>MORIS MAJAR</strong>
+          <small>Personal Portfolio</small>
+        </div>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">☰</button>
+
+      <ul class="scifi-nav-links" id="nav-links">
+        <li><a href="index.html">🏠 Homepage</a></li>
+        <li><a href="biodata.html">👤 My Biodata</a></li>
+        <li><a href="portfolio.html">🗂️ My Portfolio</a></li>
+        <li><a href="video.html" class="active-pill">▶️ My Video</a></li>
+        <li><a href="comments.html">💬 Your Comments</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="scifi-main">
+    <div class="subpage-header">
+      <div class="header-badge-box">▶️</div>
+      <div>
+        <h1 class="subpage-title">My Video</h1>
+        <p class="subpage-sub">A multimedia video that showcases my work, interest, or learning journey.</p>
+      </div>
+    </div>
+
+    <div class="video-stage-row">
+      <div>
+        <div class="video-player-frame">
+          <video controls poster="assets/images/Picture Profile.jpeg">
+            <source src="assets/videos/video P1.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <div class="video-caption-bar">
+          <div class="code-badge">🎞️</div>
+          <div>
+            <strong style="display:block; font-size:0.95rem;">Video: My Multimedia Journey (Demo)</strong>
+            <span style="font-size:0.82rem; color:var(--text-muted);">
+              A short video introduction about my interests, skills, and the kinds of projects I enjoy.
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <aside class="mascot-card">
+        <div class="mascot-emoji">🎧💻</div>
+        <strong style="display:block; font-family:'Orbitron',sans-serif; font-size:0.82rem; margin-top:0.5rem; color:#f3e8ff;">
+          MEDIA LAB
+        </strong>
+        <small style="color:var(--text-muted); font-size:0.76rem;">IM22503 Showcase</small>
+      </aside>
+    </div>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

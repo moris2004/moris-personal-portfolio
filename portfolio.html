@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio | MORIS MAJAR</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="scifi-page">
+  <canvas id="scifi-canvas"></canvas>
+  <div class="sci-grid-overlay"></div>
+
+  <header class="scifi-header">
+    <nav class="scifi-nav">
+      <a href="index.html" class="brand-box">
+        <span class="brand-monogram">M</span>
+        <div class="brand-text">
+          <strong>MORIS MAJAR</strong>
+          <small>Personal Portfolio</small>
+        </div>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">☰</button>
+
+      <ul class="scifi-nav-links" id="nav-links">
+        <li><a href="index.html">🏠 Homepage</a></li>
+        <li><a href="biodata.html">👤 My Biodata</a></li>
+        <li><a href="portfolio.html" class="active-pill">🗂️ My Portfolio</a></li>
+        <li><a href="video.html">▶️ My Video</a></li>
+        <li><a href="comments.html">💬 Your Comments</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="scifi-main">
+    <div class="subpage-header">
+      <div class="header-badge-box">💼</div>
+      <div>
+        <h1 class="subpage-title">My Portfolio</h1>
+        <p class="subpage-sub">A showcase of my selected projects and works.</p>
+      </div>
+    </div>
+
+    <div class="portfolio-grid">
+      <!-- 1. 3D Modeling Project -->
+      <article class="pf-card">
+        <div>
+          <div class="pf-thumb-wrap">
+            <img src="assets/images/3D model 1.png" alt="3D Modeling Project" />
+            <span class="pf-badge">🧊 3D</span>
+          </div>
+          <h2 class="pf-title">3D Modeling Project</h2>
+          <p class="pf-desc">
+            A simple 3D asset created using 3D modeling software.
+          </p>
+        </div>
+        <button type="button" class="view-details-btn" data-project="3d">View Details →</button>
+      </article>
+
+      <!-- 2. Multimedia Design -->
+      <article class="pf-card">
+        <div>
+          <div class="pf-thumb-wrap">
+            <img src="assets/images/Multimedia 1.png" alt="Multimedia Design" />
+            <span class="pf-badge">✏️</span>
+          </div>
+          <h2 class="pf-title">Multimedia Design</h2>
+          <p class="pf-desc">
+            A creative design project involving graphic design, UI/UX, and digital content creation.
+          </p>
+        </div>
+        <button type="button" class="view-details-btn" data-project="multimedia">View Details →</button>
+      </article>
+
+      <!-- 3. AR Project -->
+      <article class="pf-card">
+        <div>
+          <div class="pf-thumb-wrap">
+            <img src="assets/images/Ar 1.png" alt="AR Project" />
+            <span class="pf-badge">AR</span>
+          </div>
+          <h2 class="pf-title">AR Project</h2>
+          <p class="pf-desc">
+            An interactive AR experience that displays a 3D object in real world.
+          </p>
+        </div>
+        <button type="button" class="view-details-btn" data-project="ar">View Details →</button>
+      </article>
+    </div>
+  </main>
+
+  <!-- Modal Popup to Show All Project Images -->
+  <div class="pf-modal" id="pf-modal" role="dialog" aria-modal="true">
+    <div class="pf-modal-box">
+      <div class="pf-modal-top">
+        <h2 id="pf-modal-title" style="font-family:'Orbitron',sans-serif; font-size:1.15rem; color:#fff;">Project Gallery</h2>
+        <button type="button" class="pf-modal-close" id="pf-modal-close" aria-label="Close">✕</button>
+      </div>
+      <div class="pf-gallery-grid" id="pf-modal-gallery"></div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
